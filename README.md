@@ -2,6 +2,8 @@
 
 A small web application that protects files with symmetric-key encryption. The user chooses a file and a password, encrypts it with **AES** (256-bit key) or **DES** (56-bit effective key), and gets back an encrypted `.enc` file. The same password decrypts it again. The app detects wrong passwords, checks with a SHA-256 fingerprint that the decrypted file is identical to the original, and compares AES and DES by encryption time, decryption time and key size. It was made for the Computer Security course (CIA triad: confidentiality = encryption, integrity = hash check).
 
+**Live demo:** https://amaribrahim-1.github.io/Cyber-Security-Project/
+
 ## Requirements
 
 - Node.js 18 or newer
